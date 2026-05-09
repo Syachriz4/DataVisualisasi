@@ -1,0 +1,21 @@
+{
+  "name": "ptn-visualization",
+  "version": "1.0.0",
+  "description": "Visualisasi data daya tampung PTN dengan D3.js - Paper SINTA 2",
+  "main": "index.js",
+  "scripts": {
+    "dev": "http-server -p 8080 -c-1",
+    "build-data": "node scripts/prepare-data.js"
+  },
+  "keywords": [
+    "d3",
+    "visualization",
+    "education",
+    "ptn"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "openpyxl": "^3.0.0"
+  }
+}

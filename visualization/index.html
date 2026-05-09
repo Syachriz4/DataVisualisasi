@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualisasi Data Daya Tampung PTN</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Visualisasi Multi-Dimensi Daya Tampung PTN Indonesia</h1>
+            <p class="subtitle">Data Pendaftaran PTN 2025 dengan View Fusion Framework</p>
+        </header>
+
+        <nav class="controls">
+            <button class="btn active" data-view="treemap">Treemap Hierarki</button>
+            <button class="btn" data-view="bubble">Bubble Chart</button>
+            <button class="btn" data-view="map">Peta Sebaran</button>
+            <button class="btn" data-view="comparison">Perbandingan Keketatan</button>
+        </nav>
+
+        <div class="main-content">
+            <div class="visualization-area">
+                <div id="treemap-view" class="view active"></div>
+                <div id="bubble-view" class="view"></div>
+                <div id="map-view" class="view"></div>
+                <div id="comparison-view" class="view"></div>
+            </div>
+
+            <div class="sidebar">
+                <div class="panel">
+                    <h3>Filter & Info</h3>
+                    <div class="filter-group">
+                        <label>Jalur:</label>
+                        <select id="filter-jalur">
+                            <option value="">Semua</option>
+                            <option value="SNBP">SNBP</option>
+                            <option value="SNBT">SNBT</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Kategori PTN:</label>
+                        <select id="filter-kategori">
+                            <option value="">Semua</option>
+                            <option value="Akademik">Akademik</option>
+                            <option value="Vokasi">Vokasi</option>
+                            <option value="KIN">KIN</option>
+                        </select>
+                    </div>
+                    <div class="stats">
+                        <h4>Statistik Global</h4>
+                        <p>Total PTN: <span id="stat-ptn">-</span></p>
+                        <p>Total Prodi: <span id="stat-prodi">-</span></p>
+                        <p>Total Daya Tampung: <span id="stat-daya">-</span></p>
+                        <p>Total Peminat: <span id="stat-peminat">-</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/d3-utils.js"></script>
+    <script src="js/treemap.js"></script>
+    <script src="js/bubble.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/comparison.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

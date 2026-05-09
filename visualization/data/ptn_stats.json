@@ -1,0 +1,1170 @@
+[
+  {
+    "ptn": "UNIVERSITAS SYIAH KUALA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 160,
+    "total_daya": 6735,
+    "total_peminat": 61826,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS MALIKUSSALEH",
+    "kategori": "PTN Akademik",
+    "total_prodi": 78,
+    "total_daya": 6623,
+    "total_peminat": 15405,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS TEUKU UMAR",
+    "kategori": "PTN Akademik",
+    "total_prodi": 54,
+    "total_daya": 2463,
+    "total_peminat": 5414,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SAMUDRA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 68,
+    "total_daya": 2412,
+    "total_peminat": 7173,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "ISBI ACEH",
+    "kategori": "PTN Akademik",
+    "total_prodi": 22,
+    "total_daya": 437,
+    "total_peminat": 244,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SUMATERA UTARA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 132,
+    "total_daya": 5675,
+    "total_peminat": 100818,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI MEDAN",
+    "kategori": "PTN Akademik",
+    "total_prodi": 117,
+    "total_daya": 9388,
+    "total_peminat": 52026,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS RIAU",
+    "kategori": "PTN Akademik",
+    "total_prodi": 130,
+    "total_daya": 5694,
+    "total_peminat": 71302,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS MARITIM RAJA ALI HAJI",
+    "kategori": "PTN Akademik",
+    "total_prodi": 60,
+    "total_daya": 2752,
+    "total_peminat": 6119,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS ANDALAS",
+    "kategori": "PTN Akademik",
+    "total_prodi": 118,
+    "total_daya": 5712,
+    "total_peminat": 60579,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI PADANG",
+    "kategori": "PTN Akademik",
+    "total_prodi": 202,
+    "total_daya": 8369,
+    "total_peminat": 86194,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "ISI PADANG PANJANG",
+    "kategori": "PTN Akademik",
+    "total_prodi": 44,
+    "total_daya": 1283,
+    "total_peminat": 2126,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS JAMBI",
+    "kategori": "PTN Akademik",
+    "total_prodi": 142,
+    "total_daya": 5959,
+    "total_peminat": 39335,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS BENGKULU",
+    "kategori": "PTN Akademik",
+    "total_prodi": 110,
+    "total_daya": 3914,
+    "total_peminat": 32788,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SRIWIJAYA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 122,
+    "total_daya": 6019,
+    "total_peminat": 75416,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS BANGKA BELITUNG",
+    "kategori": "PTN Akademik",
+    "total_prodi": 64,
+    "total_daya": 2343,
+    "total_peminat": 8993,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS LAMPUNG",
+    "kategori": "PTN Akademik",
+    "total_prodi": 160,
+    "total_daya": 8213,
+    "total_peminat": 65769,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "INSTITUT TEKNOLOGI SUMATERA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 82,
+    "total_daya": 5003,
+    "total_peminat": 26437,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SULTAN AGENG TIRTAYASA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 96,
+    "total_daya": 7844,
+    "total_peminat": 49215,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS INDONESIA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 160,
+    "total_daya": 5200,
+    "total_peminat": 148021,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI JAKARTA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 158,
+    "total_daya": 4784,
+    "total_peminat": 95210,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UPN \"VETERAN\" JAKARTA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 60,
+    "total_daya": 3291,
+    "total_peminat": 68077,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS TERBUKA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 10,
+    "total_daya": 370,
+    "total_peminat": 0,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SINGAPERBANGSA KARAWANG",
+    "kategori": "PTN Akademik",
+    "total_prodi": 69,
+    "total_daya": 3454,
+    "total_peminat": 23372,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "INSTITUT TEKNOLOGI BANDUNG",
+    "kategori": "PTN Akademik",
+    "total_prodi": 48,
+    "total_daya": 2617,
+    "total_peminat": 52908,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS PADJADJARAN",
+    "kategori": "PTN Akademik",
+    "total_prodi": 146,
+    "total_daya": 5575,
+    "total_peminat": 128899,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS PENDIDIKAN INDONESIA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 212,
+    "total_daya": 9224,
+    "total_peminat": 106969,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "ISBI BANDUNG",
+    "kategori": "PTN Akademik",
+    "total_prodi": 24,
+    "total_daya": 519,
+    "total_peminat": 2598,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "INSTITUT PERTANIAN BOGOR",
+    "kategori": "PTN Akademik",
+    "total_prodi": 136,
+    "total_daya": 5721,
+    "total_peminat": 99780,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SILIWANGI",
+    "kategori": "PTN Akademik",
+    "total_prodi": 57,
+    "total_daya": 4143,
+    "total_peminat": 28211,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS JENDERAL SOEDIRMAN",
+    "kategori": "PTN Akademik",
+    "total_prodi": 114,
+    "total_daya": 7094,
+    "total_peminat": 69089,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS TIDAR",
+    "kategori": "PTN Akademik",
+    "total_prodi": 57,
+    "total_daya": 3294,
+    "total_peminat": 26893,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SEBELAS MARET",
+    "kategori": "PTN Akademik",
+    "total_prodi": 196,
+    "total_daya": 6029,
+    "total_peminat": 129247,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "ISI SURAKARTA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 42,
+    "total_daya": 1164,
+    "total_peminat": 4259,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS DIPONEGORO",
+    "kategori": "PTN Akademik",
+    "total_prodi": 138,
+    "total_daya": 7760,
+    "total_peminat": 129725,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI SEMARANG",
+    "kategori": "PTN Akademik",
+    "total_prodi": 154,
+    "total_daya": 6358,
+    "total_peminat": 78944,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS GADJAH MADA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 186,
+    "total_daya": 5674,
+    "total_peminat": 121724,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI YOGYAKARTA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 164,
+    "total_daya": 4415,
+    "total_peminat": 87133,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UPN \"VETERAN\" YOGYAKARTA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 44,
+    "total_daya": 4139,
+    "total_peminat": 53520,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "ISI YOGYAKARTA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 48,
+    "total_daya": 1308,
+    "total_peminat": 9080,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS JEMBER",
+    "kategori": "PTN Akademik",
+    "total_prodi": 152,
+    "total_daya": 7526,
+    "total_peminat": 54529,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS BRAWIJAYA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 170,
+    "total_daya": 9693,
+    "total_peminat": 115904,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI MALANG",
+    "kategori": "PTN Akademik",
+    "total_prodi": 160,
+    "total_daya": 8556,
+    "total_peminat": 78460,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS AIRLANGGA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 124,
+    "total_daya": 5183,
+    "total_peminat": 97080,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "INSTITUT TEKNOLOGI SEPULUH NOPEMBER",
+    "kategori": "PTN Akademik",
+    "total_prodi": 114,
+    "total_daya": 4081,
+    "total_peminat": 55760,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI SURABAYA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 238,
+    "total_daya": 14563,
+    "total_peminat": 108849,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS TRUNOJOYO MADURA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 58,
+    "total_daya": 5388,
+    "total_peminat": 10139,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UPN \"VETERAN\" JAWA TIMUR",
+    "kategori": "PTN Akademik",
+    "total_prodi": 58,
+    "total_daya": 4770,
+    "total_peminat": 36534,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS TANJUNGPURA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 138,
+    "total_daya": 5958,
+    "total_peminat": 41506,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS PALANGKARAYA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 88,
+    "total_daya": 3128,
+    "total_peminat": 14616,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS LAMBUNG MANGKURAT",
+    "kategori": "PTN Akademik",
+    "total_prodi": 146,
+    "total_daya": 5215,
+    "total_peminat": 31839,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS MULAWARMAN",
+    "kategori": "PTN Akademik",
+    "total_prodi": 140,
+    "total_daya": 4628,
+    "total_peminat": 39748,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "INSTITUT TEKNOLOGI KALIMANTAN",
+    "kategori": "PTN Akademik",
+    "total_prodi": 50,
+    "total_daya": 2126,
+    "total_peminat": 8537,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS BORNEO TARAKAN",
+    "kategori": "PTN Akademik",
+    "total_prodi": 48,
+    "total_daya": 1731,
+    "total_peminat": 7430,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS UDAYANA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 108,
+    "total_daya": 6021,
+    "total_peminat": 40796,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS PENDIDIKAN GANESHA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 104,
+    "total_daya": 6317,
+    "total_peminat": 13478,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "ISI BALI",
+    "kategori": "PTN Akademik",
+    "total_prodi": 37,
+    "total_daya": 1242,
+    "total_peminat": 1445,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS MATARAM",
+    "kategori": "PTN Akademik",
+    "total_prodi": 88,
+    "total_daya": 4720,
+    "total_peminat": 46513,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NUSA CENDANA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 98,
+    "total_daya": 5244,
+    "total_peminat": 31787,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS TIMOR",
+    "kategori": "PTN Akademik",
+    "total_prodi": 36,
+    "total_daya": 1944,
+    "total_peminat": 2926,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS HASANUDDIN",
+    "kategori": "PTN Akademik",
+    "total_prodi": 175,
+    "total_daya": 9285,
+    "total_peminat": 79292,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI MAKASSAR",
+    "kategori": "PTN Akademik",
+    "total_prodi": 198,
+    "total_daya": 9116,
+    "total_peminat": 55045,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "INSTITUT TEKNOLOGI BJ. HABIBIE SULAWESI SELATAN",
+    "kategori": "PTN Akademik",
+    "total_prodi": 36,
+    "total_daya": 1040,
+    "total_peminat": 1411,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SAM RATULANGI",
+    "kategori": "PTN Akademik",
+    "total_prodi": 100,
+    "total_daya": 4374,
+    "total_peminat": 17503,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI MANADO",
+    "kategori": "PTN Akademik",
+    "total_prodi": 100,
+    "total_daya": 2797,
+    "total_peminat": 4030,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS TADULAKO",
+    "kategori": "PTN Akademik",
+    "total_prodi": 130,
+    "total_daya": 7130,
+    "total_peminat": 30997,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SULAWESI BARAT",
+    "kategori": "PTN Akademik",
+    "total_prodi": 76,
+    "total_daya": 2787,
+    "total_peminat": 10097,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS HALUOLEO",
+    "kategori": "PTN Akademik",
+    "total_prodi": 166,
+    "total_daya": 6642,
+    "total_peminat": 34929,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS NEGERI GORONTALO",
+    "kategori": "PTN Akademik",
+    "total_prodi": 132,
+    "total_daya": 5567,
+    "total_peminat": 21031,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS SEMBILAN BELAS NOVEMBER KOLAKA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 62,
+    "total_daya": 1645,
+    "total_peminat": 2325,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS PATTIMURA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 164,
+    "total_daya": 4924,
+    "total_peminat": 9794,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS KHAIRUN",
+    "kategori": "PTN Akademik",
+    "total_prodi": 80,
+    "total_daya": 3068,
+    "total_peminat": 6411,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS CENDERAWASIH",
+    "kategori": "PTN Akademik",
+    "total_prodi": 108,
+    "total_daya": 3628,
+    "total_peminat": 5076,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS MUSAMUS MERAUKE",
+    "kategori": "PTN Akademik",
+    "total_prodi": 62,
+    "total_daya": 1788,
+    "total_peminat": 1299,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "ISBI TANAH PAPUA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 10,
+    "total_daya": 110,
+    "total_peminat": 13,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UNIVERSITAS PAPUA",
+    "kategori": "PTN Akademik",
+    "total_prodi": 94,
+    "total_daya": 2140,
+    "total_peminat": 1223,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI LHOKSEUMAWE",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 52,
+    "total_daya": 1751,
+    "total_peminat": 5836,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI MEDAN",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 54,
+    "total_daya": 2613,
+    "total_peminat": 30910,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI BATAM",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 44,
+    "total_daya": 1314,
+    "total_peminat": 13537,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI BENGKALIS",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 36,
+    "total_daya": 1275,
+    "total_peminat": 2700,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI PADANG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 66,
+    "total_daya": 1844,
+    "total_peminat": 21622,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK PERTANIAN NEGERI PAYAKUMBUH",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 30,
+    "total_daya": 812,
+    "total_peminat": 2228,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI SRIWIJAYA",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 72,
+    "total_daya": 3190,
+    "total_peminat": 27257,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK MANUFAKTUR NEGERI BANGKA BELITUNG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 20,
+    "total_daya": 558,
+    "total_peminat": 1407,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI LAMPUNG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 78,
+    "total_daya": 3496,
+    "total_peminat": 7291,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI JAKARTA",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 70,
+    "total_daya": 1800,
+    "total_peminat": 44461,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI MEDIA KREATIF",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 46,
+    "total_daya": 1655,
+    "total_peminat": 9517,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI BANDUNG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 74,
+    "total_daya": 2061,
+    "total_peminat": 60560,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 28,
+    "total_daya": 547,
+    "total_peminat": 7000,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI INDRAMAYU",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 24,
+    "total_daya": 1026,
+    "total_peminat": 3432,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI SUBANG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 20,
+    "total_daya": 586,
+    "total_peminat": 2747,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI SEMARANG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 52,
+    "total_daya": 1993,
+    "total_peminat": 30571,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI CILACAP",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 26,
+    "total_daya": 883,
+    "total_peminat": 3550,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK MARITIM NEGERI INDONESIA",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 14,
+    "total_daya": 596,
+    "total_peminat": 2041,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI BANYUWANGI",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 38,
+    "total_daya": 1336,
+    "total_peminat": 2711,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI JEMBER",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 78,
+    "total_daya": 3855,
+    "total_peminat": 12898,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI MADIUN",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 30,
+    "total_daya": 1042,
+    "total_peminat": 7749,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI MALANG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 82,
+    "total_daya": 3560,
+    "total_peminat": 34710,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK PERKAPALAN NEGERI SURABAYA",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 34,
+    "total_daya": 1614,
+    "total_peminat": 13724,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA (PENS)",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 46,
+    "total_daya": 1399,
+    "total_peminat": 16381,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI MADURA",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 16,
+    "total_daya": 513,
+    "total_peminat": 1336,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI PONTIANAK",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 68,
+    "total_daya": 2256,
+    "total_peminat": 9742,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI KETAPANG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 18,
+    "total_daya": 441,
+    "total_peminat": 945,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI SAMBAS",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 22,
+    "total_daya": 752,
+    "total_peminat": 2054,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI BANJARMASIN",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 42,
+    "total_daya": 1803,
+    "total_peminat": 4950,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI TANAH LAUT",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 20,
+    "total_daya": 719,
+    "total_peminat": 1179,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI NUNUKAN",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 8,
+    "total_daya": 166,
+    "total_peminat": 142,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK PERTANIAN NEGERI SAMARINDA",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 28,
+    "total_daya": 519,
+    "total_peminat": 619,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI SAMARINDA",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 52,
+    "total_daya": 1581,
+    "total_peminat": 10266,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI BALIKPAPAN",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 24,
+    "total_daya": 1153,
+    "total_peminat": 2706,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI BALI",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 54,
+    "total_daya": 2514,
+    "total_peminat": 8050,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI KUPANG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 32,
+    "total_daya": 1310,
+    "total_peminat": 6662,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK PERTANIAN NEGERI KUPANG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 30,
+    "total_daya": 628,
+    "total_peminat": 966,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI UJUNG PANDANG",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 72,
+    "total_daya": 1726,
+    "total_peminat": 12967,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK PERTANIAN NEGERI PANGKAJENE KEPULAUAN",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 32,
+    "total_daya": 589,
+    "total_peminat": 629,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI MANADO",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 40,
+    "total_daya": 1333,
+    "total_peminat": 2505,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI NUSA UTARA",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 10,
+    "total_daya": 134,
+    "total_peminat": 49,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI AMBON",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 30,
+    "total_daya": 981,
+    "total_peminat": 940,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK PERIKANAN NEGERI TUAL",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 20,
+    "total_daya": 336,
+    "total_peminat": 123,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "POLITEKNIK NEGERI FAKFAK",
+    "kategori": "PTN Vokasi",
+    "total_prodi": 16,
+    "total_daya": 472,
+    "total_peminat": 139,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN AR-RANIRY",
+    "kategori": "PT KIN",
+    "total_prodi": 32,
+    "total_daya": 1480,
+    "total_peminat": 2985,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SUMATERA UTARA",
+    "kategori": "PT KIN",
+    "total_prodi": 24,
+    "total_daya": 1515,
+    "total_peminat": 6003,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SYEKH ALI HASAN AHMAD ADDARY PADANGSIDIMPUAN",
+    "kategori": "PT KIN",
+    "total_prodi": 6,
+    "total_daya": 330,
+    "total_peminat": 173,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SULTAN SYARIF KASIM",
+    "kategori": "PT KIN",
+    "total_prodi": 38,
+    "total_daya": 2188,
+    "total_peminat": 6235,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN IMAM BONJOL PADANG",
+    "kategori": "PT KIN",
+    "total_prodi": 6,
+    "total_daya": 175,
+    "total_peminat": 239,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SULTAN THAHA SAIFUDDIN JAMBI",
+    "kategori": "PT KIN",
+    "total_prodi": 16,
+    "total_daya": 470,
+    "total_peminat": 923,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN RADEN FATAH",
+    "kategori": "PT KIN",
+    "total_prodi": 18,
+    "total_daya": 1044,
+    "total_peminat": 1846,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN RADEN INTAN LAMPUNG",
+    "kategori": "PT KIN",
+    "total_prodi": 8,
+    "total_daya": 540,
+    "total_peminat": 413,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN MAHMUD YUNUS BATUSANGKAR",
+    "kategori": "PT KIN",
+    "total_prodi": 2,
+    "total_daya": 126,
+    "total_peminat": 89,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SJECH M. DJAMIL DJAMBEK BUKITTINGGI",
+    "kategori": "PT KIN",
+    "total_prodi": 8,
+    "total_daya": 252,
+    "total_peminat": 277,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SULTAN MAULANA HASANUDDIN BANTEN",
+    "kategori": "PT KIN",
+    "total_prodi": 10,
+    "total_daya": 208,
+    "total_peminat": 636,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN JAKARTA",
+    "kategori": "PT KIN",
+    "total_prodi": 52,
+    "total_daya": 3271,
+    "total_peminat": 25612,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SUNAN GUNUNG DJATI",
+    "kategori": "PT KIN",
+    "total_prodi": 34,
+    "total_daya": 1835,
+    "total_peminat": 13423,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN WALISONGO",
+    "kategori": "PT KIN",
+    "total_prodi": 28,
+    "total_daya": 1603,
+    "total_peminat": 3664,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN RADEN MAS SAID SURAKARTA",
+    "kategori": "PT KIN",
+    "total_prodi": 14,
+    "total_daya": 400,
+    "total_peminat": 730,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SUNAN KALIJAGA",
+    "kategori": "PT KIN",
+    "total_prodi": 38,
+    "total_daya": 1778,
+    "total_peminat": 6216,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN PROFESOR KIAI HAJI SAIFUDDIN ZUHRI PURWOKERTO",
+    "kategori": "PT KIN",
+    "total_prodi": 8,
+    "total_daya": 348,
+    "total_peminat": 592,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SALATIGA",
+    "kategori": "PT KIN",
+    "total_prodi": 8,
+    "total_daya": 450,
+    "total_peminat": 802,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN K.H. ABDURRAHMAN WAHID PEKALONGAN",
+    "kategori": "PT KIN",
+    "total_prodi": 12,
+    "total_daya": 500,
+    "total_peminat": 1267,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN MALANG",
+    "kategori": "PT KIN",
+    "total_prodi": 36,
+    "total_daya": 3010,
+    "total_peminat": 7857,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SUNAN AMPEL SURABAYA",
+    "kategori": "PT KIN",
+    "total_prodi": 46,
+    "total_daya": 2828,
+    "total_peminat": 7876,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN ANTASARI BANJARMASIN",
+    "kategori": "PT KIN",
+    "total_prodi": 6,
+    "total_daya": 198,
+    "total_peminat": 437,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN SULTAN AJI MUHAMMAD IDRIS SAMARINDA",
+    "kategori": "PT KIN",
+    "total_prodi": 2,
+    "total_daya": 64,
+    "total_peminat": 94,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN MATARAM",
+    "kategori": "PT KIN",
+    "total_prodi": 10,
+    "total_daya": 254,
+    "total_peminat": 676,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN ALAUDDIN",
+    "kategori": "PT KIN",
+    "total_prodi": 34,
+    "total_daya": 1690,
+    "total_peminat": 4747,
+    "avg_rasio": 0
+  },
+  {
+    "ptn": "UIN DATOKARAMA PALU",
+    "kategori": "PT KIN",
+    "total_prodi": 6,
+    "total_daya": 200,
+    "total_peminat": 264,
+    "avg_rasio": 0
+  }
+]

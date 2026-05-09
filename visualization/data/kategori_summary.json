@@ -1,0 +1,26 @@
+[
+  {
+    "kategori": "PTN Akademik",
+    "total_ptn": 76,
+    "total_prodi": 8032,
+    "total_daya": 363046,
+    "total_peminat": 3349190,
+    "avg_rasio": 0
+  },
+  {
+    "kategori": "PTN Vokasi",
+    "total_ptn": 44,
+    "total_prodi": 1748,
+    "total_daya": 60732,
+    "total_peminat": 431809,
+    "avg_rasio": 0
+  },
+  {
+    "kategori": "PT KIN",
+    "total_ptn": 26,
+    "total_prodi": 502,
+    "total_daya": 26757,
+    "total_peminat": 94076,
+    "avg_rasio": 0
+  }
+]
